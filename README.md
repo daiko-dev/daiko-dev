@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="DAIKO — Software Engineer · Web, AI & Security" width="100%" />
+    <img src="./assets/hero-dark.svg" alt="Daiko — Software Engineer (Web, AI & Security)" width="100%" />
   </picture>
 </a>
 
@@ -20,23 +20,45 @@
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,go,bun,py,fastapi,kotlin,postgres,sqlite,docker,cloudflare&theme=dark&perline=15" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,go,bun,py,fastapi,kotlin,postgres,sqlite,docker,cloudflare&theme=light&perline=15" />
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,go,bun,py,fastapi,kotlin,postgres,sqlite,docker,cloudflare&theme=dark&perline=15" alt="Stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img src="./assets/about-dark.svg" alt="About Daiko — Short version, Currently building, Learning, Open to" width="100%" />
 </picture>
 
 <br/><br/>
 
-<a href="https://daikodev.com" target="_blank">
-  <img src="https://img.shields.io/badge/daikodev.com-18181b?style=for-the-badge&logo=googlechrome&logoColor=ac77f2" alt="Portfolio" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" alt="Engineering Stack — Frontend, Backend, Databases, AI, Security, DevOps and Cloud" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/galaxy-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/galaxy-light.svg" />
+  <img src="./assets/galaxy-dark.svg" alt="GitHub Contribution Galaxy" width="100%" />
+</picture>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Espa%C3%B1ol-Native-18181b?style=for-the-badge&labelColor=ac77f2&color=18181b" alt="Spanish Native" />
 &nbsp;
-<a href="mailto:contact@daikodev.com">
-  <img src="https://img.shields.io/badge/contact%40daikodev.com-18181b?style=for-the-badge&logo=gmail&logoColor=3aa0dc" alt="Email" />
+<img src="https://img.shields.io/badge/English-Fluent-18181b?style=for-the-badge&labelColor=3aa0dc&color=18181b" alt="English Fluent" />
+
+<br/>
+
+<a href="https://daikodev.com" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-daikodev.com-ac77f2?style=for-the-badge&logo=googlechrome&logoColor=f4f4f5&labelColor=18181b" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="https://github.com/daiko-dev" target="_blank">
-  <img src="https://img.shields.io/badge/daiko--dev-18181b?style=for-the-badge&logo=github&logoColor=f4f4f5" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-daiko--dev-3aa0dc?style=for-the-badge&logo=github&logoColor=f4f4f5&labelColor=18181b" alt="GitHub" />
+</a>
+&nbsp;
+<a href="mailto:contact@daikodev.com">
+  <img src="https://img.shields.io/badge/Email-contact%40daikodev.com-f4f4f5?style=for-the-badge&logo=gmail&logoColor=f4f4f5&labelColor=18181b" alt="Email" />
 </a>
 
 <br/><br/>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" role="img" aria-label="About and Focus">
+  <g transform="translate(0, 0)">
+      <rect x="0.5" y="0.5" width="421" height="131" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="0.5" y="18" width="3" height="22" rx="1.5" fill="#7c3aed"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#09090b">The short version</text>
+      <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Developer who enjoys the messy middle where backend logic</text><text x="20" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">meets frontend craft — turning ambiguous problems into clean,</text><text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">maintainable code and poking at new tools after hours.</text>
+      <text x="20" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-style="italic" font-size="11.5" fill="#475569">&quot;I'd rather debug a heisenbug than write boilerplate.&quot;</text>
+    </g>
+<g transform="translate(438, 0)">
+      <rect x="0.5" y="0.5" width="421" height="131" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="0.5" y="18" width="3" height="22" rx="1.5" fill="#0284c7"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#09090b">Currently building</text>
+      <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Production web apps with Next.js + TypeScript</text><text x="20" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Concurrent backend APIs in Go, Bun, Hono &amp; FastAPI</text><text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Claude Code, Gemini &amp; MCP inside daily dev loops</text><text x="20" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Defensive OSINT &amp; webhook security tooling</text>
+      
+    </g>
+<g transform="translate(0, 144)">
+      <rect x="0.5" y="0.5" width="421" height="131" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="0.5" y="18" width="3" height="22" rx="1.5" fill="#059669"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#09090b">Learning</text>
+      <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Distributed systems &amp; event-driven architectures</text><text x="20" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Edge runtime internals (Cloudflare Workers, Vercel Edge)</text><text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Agentic patterns &amp; structured extraction pipelines</text><text x="20" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› When not to reach for AI in a pipeline</text>
+      
+    </g>
+<g transform="translate(438, 144)">
+      <rect x="0.5" y="0.5" width="421" height="131" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="0.5" y="18" width="3" height="22" rx="1.5" fill="#7c3aed"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#09090b">Open to</text>
+      <text x="20" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Open-source collaboration</text><text x="20" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Side projects with people who care about craft</text><text x="20" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Mentoring developers breaking into full-stack</text><text x="20" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">› Conversations about AI &amp; security engineering</text>
+      
+    </g>
+</svg>
