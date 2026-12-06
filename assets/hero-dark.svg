@@ -1,67 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="DAIKO — Software Engineer: Web, AI and Security">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168" role="img" aria-label="DAIKO — Software Engineer: Web, AI and Security">
   <defs>
-    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.7"/>
-    </pattern>
-    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00C6FB" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00C6FB" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#10B981" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    <linearGradient id="brandLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ac77f2"/>
+      <stop offset="100%" stop-color="#3aa0dc"/>
     </linearGradient>
-    <radialGradient id="glow" cx="84%" cy="18%" r="46%">
-      <stop offset="0%" stop-color="#00C6FB" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#00C6FB" stop-opacity="0"/>
+    <radialGradient id="subtleGlow" cx="92%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#ac77f2" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#3aa0dc" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#18181b" stop-opacity="0"/>
     </radialGradient>
-    <style>
-      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 42px 35px; }
-      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="859" height="231" rx="16" fill="#111722" stroke="#222C3E"/>
-  <rect x="1" y="1" width="858" height="230" rx="15" fill="url(#dots)"/>
-  <rect x="1" y="1" width="858" height="230" rx="15" fill="url(#glow)"/>
-  <rect x="28" y="1" width="804" height="2" fill="url(#accentBar)"/>
+  <rect x="0.5" y="0.5" width="859" height="167" rx="14" fill="#18181b" stroke="#27272a"/>
+  <rect x="1" y="1" width="858" height="166" rx="13" fill="url(#subtleGlow)"/>
+  <rect x="28" y="1" width="120" height="2" rx="1" fill="url(#brandLine)"/>
 
-  <!-- Top Status Row -->
-  <rect x="28" y="22" width="244" height="26" rx="13" fill="#092B22" stroke="#115E48"/>
-  <circle class="pulse" cx="42" cy="35" r="4" fill="#10B981"/>
-  <text x="54" y="39" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#10B981" letter-spacing="0.4">AVAILABLE · OPEN TO SYSTEMS WORK</text>
+  <!-- Header row -->
+  <text x="28" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f4f4f5" letter-spacing="-0.9">DAIKO</text>
 
-  <rect x="692" y="22" width="140" height="26" rx="13" fill="#161F2E" stroke="#263348"/>
-  <text x="762" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#00C6FB">daikodev.com ↗</text>
+  <rect x="704" y="34" width="128" height="28" rx="8" fill="#1f1f23" stroke="#27272a"/>
+  <text x="768" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#f4f4f5">daikodev.com ↗</text>
 
-  <!-- Main Wordmark & Role -->
-  <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#F0F6FC" letter-spacing="-1.2">DAIKO</text>
-  <rect x="200" y="75" width="176" height="28" rx="7" fill="#0A2838" stroke="#0E4B68"/>
-  <text x="288" y="93" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#00C6FB" letter-spacing="0.6">SOFTWARE ENGINEER</text>
+  <!-- Role + factual line -->
+  <text x="28" y="94" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#ac77f2" letter-spacing="0.3">Software Engineer</text>
+  <text x="164" y="94" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#71717a">·</text>
+  <text x="178" y="94" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#3aa0dc" letter-spacing="0.3">Web, AI &amp; Security</text>
 
-  <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8B949E">
-    Building full-stack web systems, applied AI pipelines, and defensive security tooling.
-  </text>
-
-  <!-- Bottom 3 Pillars -->
-  <line x1="28" y1="162" x2="832" y2="162" stroke="#222C3E" stroke-dasharray="3 4"/>
-
-  <g transform="translate(28, 178)">
-    <rect width="254" height="34" rx="9" fill="#161F2E" stroke="#263348"/>
-    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#00C6FB">01</text>
-    <text x="38" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Web Architecture</text>
-    <text x="240" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">TS · Go</text>
-  </g>
-
-  <g transform="translate(303, 178)">
-    <rect width="254" height="34" rx="9" fill="#161F2E" stroke="#263348"/>
-    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#A78BFA">02</text>
-    <text x="38" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Applied AI Pipelines</text>
-    <text x="240" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Py · MCP</text>
-  </g>
-
-  <g transform="translate(578, 178)">
-    <rect width="254" height="34" rx="9" fill="#161F2E" stroke="#263348"/>
-    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#10B981">03</text>
-    <text x="38" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">Defensive Security</text>
-    <text x="240" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">OSINT · HMAC</text>
-  </g>
+  <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#a1a1aa">TypeScript, Python, and Go. Full-stack web systems, AI pipelines, and defensive security tooling.</text>
+  <text x="832" y="128" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#71717a">ES · EN</text>
 </svg>
