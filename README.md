@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f9b8e,50:00c6fb,100:007cf0&height=180&section=header&text=Daiko&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=FullStack%20Developer%20%E2%80%A2%20AI%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=55&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f9b8e,50:00c6fb,100:007cf0&height=180&section=header&text=Daiko&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20Web%2C%20AI%20%26%20Security&descAlignY=55&descSize=14" width="100%"/>
 
 <div align="center">
 
 <!-- Animated Typing -->
 <a href="https://git.io/typing-svg" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FB&center=true&vCenter=true&random=false&width=620&lines=console.log(%22hi%2C+i'm+daiko+%F0%9F%91%8B%22);const+role+%3D+'FullStack+Developer';dev.stack.push('AI+%2B+Web');%F0%9F%9A%80+let's+build+something" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FB&center=true&vCenter=true&random=false&width=620&lines=console.log(%22hi%2C+i'm+daiko+%F0%9F%91%8B%22);const+role+%3D+'Software+Engineer';dev.stack.push('Web+%C2%B7+AI+%C2%B7+Security');%F0%9F%9A%80+let's+build+something" alt="Typing SVG" />
 </a>
 
 <br/>
