@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="156" viewBox="0 0 422 156" role="img" aria-label="RelayHook">
+  <rect x="0.5" y="0.5" width="421" height="155" rx="14" fill="#111722" stroke="#222C3E"/>
+  <rect x="1" y="16" width="3.5" height="124" rx="2" fill="#00C6FB" opacity="0.9"/>
+
+  <rect x="20" y="18" width="105.19999999999999" height="22" rx="6" fill="#0A2838" stroke="#0E4B68"/>
+  <text x="72.6" y="32.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#00C6FB" letter-spacing="0.6">SYSTEMS · GO</text>
+
+  <text x="402" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">github/relayhook ↗</text>
+
+  <text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">RelayHook</text>
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Concurrent webhook delivery engine with worker pools,</text>
+  <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">HMAC-SHA256 signing, exponential backoff &amp; DLQ.</text>
+
+  <g transform="translate(20, 116)">
+        <rect width="46" height="22" rx="6" fill="#161F2E" stroke="#263348"/>
+        <text x="23" y="14.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C9D1D9">Go</text>
+      </g>
+  <g transform="translate(74, 116)">
+        <rect width="97.2" height="22" rx="6" fill="#161F2E" stroke="#263348"/>
+        <text x="48.6" y="14.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C9D1D9">HMAC-SHA256</text>
+      </g>
+  <g transform="translate(179.2, 116)">
+        <rect width="97.2" height="22" rx="6" fill="#161F2E" stroke="#263348"/>
+        <text x="48.6" y="14.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C9D1D9">Concurrency</text>
+      </g>
+  <g transform="translate(284.4, 116)">
+        <rect width="46" height="22" rx="6" fill="#161F2E" stroke="#263348"/>
+        <text x="23" y="14.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C9D1D9">DLQ</text>
+      </g>
+</svg>

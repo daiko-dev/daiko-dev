@@ -1,13 +1,79 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f9b8e,50:00c6fb,100:007cf0&height=180&section=header&text=Daiko&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20Web%2C%20AI%20%26%20Security&descAlignY=55&descSize=14" width="100%"/>
-
 <div align="center">
 
-<!-- Animated Typing -->
-<a href="https://git.io/typing-svg" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FB&center=true&vCenter=true&random=false&width=620&lines=console.log(%22hi%2C+i'm+daiko+%F0%9F%91%8B%22);const+role+%3D+'Software+Engineer';dev.stack.push('Web+%C2%B7+AI+%C2%B7+Security');%F0%9F%9A%80+let's+build+something" alt="Typing SVG" />
+<!-- Hero Bento Banner -->
+<a href="https://daikodev.com" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="DAIKO — Software Engineer · Web, AI & Security" width="100%" />
+  </picture>
 </a>
 
+<br/><br/>
+
+<!-- 3-Column Identity & Focus Bento -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img src="./assets/bento-dark.svg" alt="Engineering Profile, Current Focus & Signal" width="100%" />
+</picture>
+
+</div>
+
 <br/>
+
+### `01 // SELECTED SYSTEMS`
+
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiko-dev/relayhook" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-relayhook-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-relayhook-light.svg" />
+          <img src="./assets/card-relayhook-dark.svg" alt="RelayHook — Concurrent webhook delivery engine in Go" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/daiko-dev/surface-auditor" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-surface-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-surface-light.svg" />
+          <img src="./assets/card-surface-dark.svg" alt="Surface Auditor — Passive OSINT & defensive attack-surface auditor" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://daikodev.com/en/projects/audio-to-crm/" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-audio-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-audio-light.svg" />
+          <img src="./assets/card-audio-dark.svg" alt="Audio-to-CRM — Voice notes to validated CRM records" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://daikodev.com" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-light.svg" />
+          <img src="./assets/card-portfolio-dark.svg" alt="daikodev.com — Editorial engineering portfolio" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+### `02 // CONTRIBUTION GRAPH`
+
+<div align="center">
 
 <!-- 🎮 Pacman Contribution Graph -->
 <picture>
@@ -18,154 +84,110 @@
 
 </div>
 
----
+<br/>
 
-<!-- 📊 GitHub Stats -->
+### `03 // TECH STACK`
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=daiko-dev&show_icons=true&hide_border=true&theme=react&bg_color=0D1117&title_color=00C6FB&icon_color=00C6FB&text_color=ffffff&custom_title=Daiko's%20GitHub%20Stats&count_private=true" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=daiko-dev&theme=react&hide_border=true&background=0D1117&ring=00C6FB&fire=00C6FB&curr=00C6FB&sideLabels=true" height="170" alt="GitHub Streak" />
-
-
-</div>
-
----
-
-<!-- 🎯 About Me -->
-
-## <img src="https://media.giphy.com/media/hvRJCLFz0bN4l4SQ5g/giphy.gif" width="32px" /> About Me
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👋 The short version</h3>
-      <p>Hey, I'm <b>Daiko</b> — a developer who genuinely enjoys the messy middle where backend logic meets frontend craft. I spend my days turning ambiguous problems into clean, maintainable code, and my evenings poking at new tools just to see what they can do.</p>
-      <p align="center"><i>"I'd rather debug a heisenbug than write boilerplate."</i></p>
+      <sub><b>WEB &amp; MOBILE UI</b></sub><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,dart&theme=dark&perline=7" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,dart&theme=light&perline=7" />
+        <img src="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,tailwind,flutter,dart&theme=dark&perline=7" alt="Web & Mobile UI" />
+      </picture>
     </td>
     <td width="50%" valign="top">
-      <h3>🔭 Currently building</h3>
-      <ul>
-        <li>Production-grade web apps with <b>Next.js</b> + <b>TypeScript</b></li>
-        <li>Backend APIs that scale without losing their soul</li>
-        <li>Embedding <b>Claude Code</b> & <b>Gemini</b> deep in my dev loop</li>
-        <li>Experiments with <b>MCP (Model Context Protocol)</b></li>
-      </ul>
+      <sub><b>BACKEND &amp; SYSTEMS</b></sub><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,bun,nodejs,py,fastapi,kotlin,cs&theme=dark&perline=7" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,bun,nodejs,py,fastapi,kotlin,cs&theme=light&perline=7" />
+        <img src="https://skillicons.dev/icons?i=go,bun,nodejs,py,fastapi,kotlin,cs&theme=dark&perline=7" alt="Backend & Systems" />
+      </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 Learning</h3>
-      <ul>
-        <li>Distributed systems & event-driven architectures</li>
-        <li>Edge runtime internals (Cloudflare Workers, Vercel Edge)</li>
-        <li>Agentic patterns & better prompting for code work</li>
-        <li>When <b>not</b> to reach for AI in a pipeline</li>
-      </ul>
+      <sub><b>DATA &amp; INFRASTRUCTURE</b></sub><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,mysql,prisma,docker,cloudflare,vercel&theme=dark&perline=7" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,mysql,prisma,docker,cloudflare,vercel&theme=light&perline=7" />
+        <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,prisma,docker,cloudflare,vercel&theme=dark&perline=7" alt="Data & Infrastructure" />
+      </picture>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 Open to</h3>
-      <ul>
-        <li>Open-source collaboration</li>
-        <li>Side projects with people who care about craft</li>
-        <li>Mentoring developers breaking into fullstack</li>
-        <li>Conversations about AI in software engineering</li>
-      </ul>
+      <sub><b>AI, VALIDATION &amp; SECURITY</b></sub><br/><br/>
+      <img src="https://img.shields.io/badge/Hono-111722?style=flat-square&logo=hono&logoColor=FF6B2B" alt="Hono" />
+      <img src="https://img.shields.io/badge/Zod-111722?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
+      <img src="https://img.shields.io/badge/Pydantic-111722?style=flat-square&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+      <img src="https://img.shields.io/badge/Groq%20%2F%20Whisper-111722?style=flat-square&logo=openai&logoColor=00C6FB" alt="Groq Whisper" />
+      <img src="https://img.shields.io/badge/OSINT-111722?style=flat-square&logo=shield&logoColor=10B981" alt="OSINT" />
+      <img src="https://img.shields.io/badge/Webhooks%20%2F%20HMAC-111722?style=flat-square&logo=letsencrypt&logoColor=10B981" alt="Webhooks HMAC" />
+      <img src="https://img.shields.io/badge/Claude%20Code-111722?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/MCP-111722?style=flat-square&logo=modelcontextprotocol&logoColor=A78BFA" alt="MCP" />
     </td>
   </tr>
 </table>
-
----
-
-<!-- 🌍 Languages -->
-
-## 🌍 Languages
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Espa%C3%B1ol-Native-FFD43B?style=for-the-badge&labelColor=1A1A1A" alt="Spanish">
-  <img src="https://img.shields.io/badge/English-Fluent-1E90FF?style=for-the-badge&labelColor=1A1A1A" alt="English">
 </div>
-
----
-
-<!-- 💻 Tech Stack -->
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<h3>🎨 Frontend</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" alt="Frontend" />
-
-<br/><br/>
-
-<h3>⚙️ Backend</h3>
-<img src="https://skillicons.dev/icons?i=nodejs,cs,c,cpp,python&perline=5" alt="Backend" />
-
-<br/><br/>
-
-<h3>🗄️ Databases</h3>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma&perline=4" alt="Databases" />
-
-<br/><br/>
-
-<h3>🛠️ DevOps & Tools</h3>
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,npm,yarn&perline=6" alt="DevOps & Tools" />
-
-<br/><br/>
-
-<h3>☁️ Cloud & Deployment</h3>
-<img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare&perline=3" alt="Cloud & Deployment" />
-
-<br/><br/>
-
-<h3>🤖 AI & Modern Tools</h3>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code">
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini">
-<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=openaiinitiative&logoColor=white" alt="MCP">
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
-
-</div>
-
----
-
-<!-- 🏅 Activity Overview -->
-## 🏅 Activity Overview
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daiko-dev&theme=react" alt="GitHub Summary" width="80%" />
-</div>
----
-
-<!-- 🚀 Let's Connect -->
-
-## 🚀 Let's Connect
-
-<div align="center">
-
-I'm always open to **collaboration** and side projects that take craft seriously.  
-Frontend, backend, full-stack, or agentic — let's explore both universes together.
 
 <br/>
 
-<a href="https://daikodev.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-daikodev.com-00C6FB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Portfolio">
-</a>
+### `04 // TELEMETRY`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daiko-dev&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daiko-dev&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daiko-dev&theme=github_dark" alt="GitHub Activity Overview" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=daiko-dev&background=111722&border=222C3E&border_radius=12&stroke=222C3E&ring=00C6FB&fire=10B981&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=00C6FB&sideLabels=8B949E&dates=64748B" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=daiko-dev&background=F8FAFC&border=D8E0EA&border_radius=12&stroke=D8E0EA&ring=0284C7&fire=059669&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=475569&dates=64748B" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daiko-dev&background=111722&border=222C3E&border_radius=12&stroke=222C3E&ring=00C6FB&fire=10B981&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=00C6FB&sideLabels=8B949E&dates=64748B" height="165" alt="GitHub Streak" />
+</picture>
 &nbsp;
-<a href="https://github.com/daiko-dev" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-daiko--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daiko-dev&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daiko-dev&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daiko-dev&theme=github_dark" height="165" alt="GitHub Stats" />
+</picture>
+
+</div>
+
+<br/>
+
+### `05 // CONNECT`
+
+<div align="center">
+
+<a href="https://daikodev.com" target="_blank">
+  <img src="https://img.shields.io/badge/PORTFOLIO-daikodev.com-00C6FB?style=for-the-badge&logo=googlechrome&logoColor=0B0F17&labelColor=111722" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="mailto:contact@daikodev.com">
-  <img src="https://img.shields.io/badge/Email-contact%40daikodev.com-D14856?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <img src="https://img.shields.io/badge/EMAIL-contact%40daikodev.com-10B981?style=for-the-badge&logo=gmail&logoColor=0B0F17&labelColor=111722" alt="Email" />
+</a>
+&nbsp;
+<a href="https://github.com/daiko-dev" target="_blank">
+  <img src="https://img.shields.io/badge/GITHUB-daiko--dev-F0F6FC?style=for-the-badge&logo=github&logoColor=0B0F17&labelColor=111722" alt="GitHub" />
 </a>
 
 <br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=daiko-dev&label=Profile%20Views&color=00C6FB&style=for-the-badge&logo=github)
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" alt="DAIKO — Web, AI & Security" width="100%" />
+</picture>
+
 </div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f9b8e,50:00c6fb,100:007cf0&height=120&section=footer" width="100%"/>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="184" viewBox="0 0 860 184" role="img" aria-label="Engineering focus, current systems, and profile details">
+  <!-- Card 1: Craft & Philosophy -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="298" height="183" rx="14" fill="#F8FAFC" stroke="#D8E0EA"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#0284C7" letter-spacing="1">01 // ENGINEERING PROFILE</text>
+    <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Clarity over boilerplate.</text>
+    <text x="20" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">I work where backend reliability meets</text>
+    <text x="20" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">sharp frontend craft — turning messy</text>
+    <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">requirements into fast, readable code.</text>
+    <rect x="20" y="140" width="258" height="26" rx="7" fill="#F1F5F9" stroke="#D8E0EA"/>
+    <text x="32" y="157" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">$ focus --mode=production-first</text>
+  </g>
+
+  <!-- Card 2: Currently Building -->
+  <g transform="translate(314, 0)">
+    <rect x="0.5" y="0.5" width="308" height="183" rx="14" fill="#F8FAFC" stroke="#D8E0EA"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#7C3AED" letter-spacing="1">02 // CURRENTLY BUILDING</text>
+
+    <circle cx="26" cy="57" r="3" fill="#0284C7"/>
+    <text x="38" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#0F172A">Concurrent Go &amp; Bun backend services</text>
+
+    <circle cx="26" cy="87" r="3" fill="#7C3AED"/>
+    <text x="38" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#0F172A">Structured AI pipelines &amp; MCP workflows</text>
+
+    <circle cx="26" cy="117" r="3" fill="#059669"/>
+    <text x="38" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#0F172A">Passive OSINT &amp; attack-surface tooling</text>
+
+    <circle cx="26" cy="147" r="3" fill="#D97706"/>
+    <text x="38" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#0F172A">Type-safe full-stack apps (Next.js / Svelte)</text>
+  </g>
+
+  <!-- Card 3: Quick Signal -->
+  <g transform="translate(638, 0)">
+    <rect x="0.5" y="0.5" width="221" height="183" rx="14" fill="#F8FAFC" stroke="#D8E0EA"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="1">03 // SIGNAL</text>
+
+    <text x="20" y="60" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">LANGUAGES</text>
+    <text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Spanish (Native) · EN (Fluent)</text>
+
+    <line x1="20" y1="94" x2="201" y2="94" stroke="#D8E0EA"/>
+
+    <text x="20" y="114" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">CORE STACK</text>
+    <text x="20" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">TypeScript · Python · Go</text>
+
+    <line x1="20" y1="146" x2="201" y2="146" stroke="#D8E0EA"/>
+
+    <text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#0284C7">Open to collab &amp; OSS</text>
+  </g>
+</svg>
