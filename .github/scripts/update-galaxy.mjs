@@ -70,47 +70,9 @@ async function fetchStats() {
   throw new Error("Could not fetch GitHub contributions via GraphQL");
 }
 
-function getStreaks(days) {
-  const sortedDays = [...days].sort((a, b) => a.date.localeCompare(b.date));
-  let longestStreak = 0;
-  let streak = 0;
-
-  for (const day of sortedDays) {
-    streak = day.contributionCount > 0 ? streak + 1 : 0;
-    longestStreak = Math.max(longestStreak, streak);
-  }
-
-  const today = Math.floor(Date.now() / 86400000);
-  const dayNumber = (date) => Date.parse(`${date}T00:00:00Z`) / 86400000;
-  let lastActiveIndex = -1;
-
-  for (let i = sortedDays.length - 1; i >= 0; i -= 1) {
-    if (sortedDays[i].contributionCount > 0) {
-      lastActiveIndex = i;
-      break;
-    }
-  }
-
-  let currentStreak = 0;
-  const daysSinceLastContribution = lastActiveIndex >= 0
-    ? today - dayNumber(sortedDays[lastActiveIndex].date)
-    : Infinity;
-  if (daysSinceLastContribution >= 0 && daysSinceLastContribution <= 1) {
-    let expectedDay = dayNumber(sortedDays[lastActiveIndex].date);
-    for (let i = lastActiveIndex; i >= 0; i -= 1) {
-      const day = sortedDays[i];
-      if (day.contributionCount === 0 || dayNumber(day.date) !== expectedDay) break;
-      currentStreak += 1;
-      expectedDay -= 1;
-    }
-  }
-
-  return { currentStreak, longestStreak };
-}
-
 function renderGalaxy(mode, data) {
   const t = themes[mode];
-  const { days, totalContribs, totalCommits, totalPRs, peakWeek, activeDays, currentStreak, longestStreak } = data;
+  const { days, totalContribs, totalCommits, totalPRs, peakWeek, activeDays } = data;
   const cx = 560;
   const cy = 112;
   let stars = "";
@@ -134,7 +96,7 @@ function renderGalaxy(mode, data) {
     }
   });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="244" viewBox="0 0 860 244" role="img" aria-label="Contribution Galaxy">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="224" viewBox="0 0 860 224" role="img" aria-label="Contribution Galaxy">
   <defs>
     <style>
       @keyframes twinkle { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.45; } }
@@ -148,24 +110,22 @@ function renderGalaxy(mode, data) {
       <stop offset="100%" stop-color="${t.bg}" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="859" height="243" rx="14" fill="${t.bg}" stroke="${t.outerBorder}"/>
+  <rect x="0.5" y="0.5" width="859" height="223" rx="14" fill="${t.bg}" stroke="${t.outerBorder}"/>
   <ellipse cx="${cx}" cy="${cy}" rx="150" ry="62" fill="url(#coreGlow_${mode})"/>
   ${stars}
   <circle cx="${cx}" cy="${cy}" r="5" fill="${t.ink}"/>
 
-  <rect x="24" y="24" width="246" height="196" rx="10" fill="${t.card}" fill-opacity="0.92" stroke="${t.cardBorder}"/>
+  <rect x="24" y="24" width="246" height="176" rx="10" fill="${t.card}" fill-opacity="0.92" stroke="${t.cardBorder}"/>
   <text x="42" y="52" font-family="${MONO}" font-weight="700" font-size="11.5" fill="${t.blue}">CONTRIBUTION GALAXY</text>
   <text x="42" y="92" font-family="${MONO}" font-weight="700" font-size="34" fill="${t.ink}">${totalContribs}</text>
   <text x="42" y="112" font-family="${SANS}" font-size="12" fill="${t.muted}">contributions in the last year</text>
   <line x1="42" y1="128" x2="250" y2="128" stroke="${t.divider}"/>
   <text x="42" y="150" font-family="${MONO}" font-size="11.5" fill="${t.violet}">COMMITS: ${totalCommits}   PRs: ${totalPRs}</text>
   <text x="42" y="172" font-family="${MONO}" font-size="11.5" fill="${t.emerald}">PEAK WK: ${peakWeek}   DAYS: ${activeDays}</text>
-  <text x="42" y="194" font-family="${MONO}" font-size="10.5" fill="${t.blue}">STREAK ${currentStreak}D / BEST ${longestStreak}D</text>
 </svg>`;
 }
 
 const stats = await fetchStats();
-Object.assign(stats, getStreaks(stats.days));
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, "galaxy-dark.svg"), renderGalaxy("dark", stats), "utf8");
 fs.writeFileSync(path.join(outDir, "galaxy-light.svg"), renderGalaxy("light", stats), "utf8");

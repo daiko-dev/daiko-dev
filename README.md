@@ -19,6 +19,13 @@
 
 <br/><br/>
 
+<!-- GitHub Streak -->
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daiko-dev&theme=react&hide_border=true&background=0D1117&ring=00C6FB&fire=00C6FB&curr=00C6FB&sideLabels=true" height="170" alt="GitHub Streak" />
+</div>
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
